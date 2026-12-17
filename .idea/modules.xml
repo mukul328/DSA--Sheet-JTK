@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/DSA--Sheet-JTK.iml" filepath="$PROJECT_DIR$/.idea/DSA--Sheet-JTK.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SearchingSorting/SearchingSorting.iml" filepath="$PROJECT_DIR$/SearchingSorting/SearchingSorting.iml" />
       <module fileurl="file://$PROJECT_DIR$/StringPractice/untitled.iml" filepath="$PROJECT_DIR$/StringPractice/untitled.iml" />
     </modules>
   </component>
